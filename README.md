@@ -71,9 +71,9 @@ Computer Engineering undergraduate at **UFERSA** (expected graduation: Dec 2027)
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AndersonCSM&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndersonCSM&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=AndersonCSM&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AndersonCSM&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
 </p>
