@@ -1,17 +1,17 @@
-# Hi, I'm Anderson Carlos 👋
+# Hi, I'm Anderson Carlos 
 
 Computer Engineering undergraduate at **UFERSA** (expected graduation: Dec 2027) and holder of a **B.S. in Science and Technology**. I build solutions across **backend & distributed systems, data analysis, applied machine learning, cloud infrastructure (Linux/AWS), and embedded/digital hardware**.
 
-- 🔭 Currently working on time-series neural networks (LSTM), embedded systems telemetry, and undergraduate research in digital architectures.
-- 🛠️ Core focus: **Python, SQL (PostgreSQL), C/C++, Java, REST APIs, Linux/AWS, and Deep Learning (PyTorch/Keras)**.
-- 🎮 Outside of code: sci-fi enthusiast (*The Hitchhiker's Guide to the Galaxy*) and strategy/resource-management gamer (*Age of Empires II*, *Cities: Skylines*, *Against the Storm*).
+- Currently working on time-series neural networks (LSTM), embedded systems telemetry, and undergraduate research in digital architectures.
+- Core focus: **Python, SQL (PostgreSQL), C/C++, Java, REST APIs, Linux/AWS, and Deep Learning (PyTorch/Keras)**.
+- Outside of code: sci-fi enthusiast (*The Hitchhiker's Guide to the Galaxy*) and strategy/resource-management gamer (*Age of Empires II*, *Cities: Skylines*, *Against the Storm*).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andersoncarlos-)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andersoncarlos799@gmail.com)
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -37,7 +37,7 @@ Computer Engineering undergraduate at **UFERSA** (expected graduation: Dec 2027)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
@@ -50,7 +50,7 @@ Computer Engineering undergraduate at **UFERSA** (expected graduation: Dec 2027)
 
 ---
 
-## 📂 Repository Index
+## Repository Index
 
 **Software Engineering, Backend & Data**
 - [`python_development`](https://github.com/AndersonCSM/python_development) — Automation scripts, algorithmic problem-solving, and Python fundamentals.
