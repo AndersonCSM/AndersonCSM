@@ -4,7 +4,7 @@
 
 I engineer end-to-end systems bridging **Software & Cloud Backend**, **Data Science & Applied AI**, and **Embedded & Digital Hardware** — focused on modular architecture, reproducible pipelines, and real-world validation.
 
-> **Open to Internships (Remote / Hybrid):** Software Engineering • Backend & Cloud • Data Analytics & Applied AI • Embedded Systems & Hardware
+> **Open to Internships (Remote):** Software Engineering • Backend & Cloud • Data Analytics & Applied AI • Embedded Systems & Hardware
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andersoncarlos-)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andersoncarlos799@gmail.com)
